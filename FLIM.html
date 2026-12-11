@@ -1,0 +1,78 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>無題ドキュメント</title>
+<link href="090413.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+</head>
+
+<body>
+<p class="X-Large-RED">FLIMにおける
+  蛍光強度の減少</p>
+<p>FLIM，という蛍光寿命の測定方法があります．<br />
+FLIMとは，蛍光寿命測定法（Fluorescence Lifetime Imaging Microscopy） ．</p>
+<p>これは，私は使ったことがありませんが，私の理解では，<br />
+  <span class="Large-Bold-RED">　パルスレーザーにより，一過的に蛍光を励起させる<br />
+  　その後の蛍光の退色の時間経過を見る</span><br />
+というもので，
+そのため，グラフの横軸は数十ナノ秒オーダーという非常に短い時間での計測となります．</p>
+<p>さて，その減衰の状況は，指数関数で表すことができ，一般的には，<br />
+  <span class="Large-Bold-Blue">　一つの指数関数</span><br />
+で表すことが多いようですが，<br />
+<span class="Large-Bold-Blue">　二つの指数関数の和</span><br />
+で表すことができる現象もあるようです．</p>
+<p>具体的には，<br />
+ 　PubMedID	22426226	Journal	Nat Commun, 2012;705, <br />
+　Title	Intracellular temperature mapping with a fluorescent polymeric thermometer and fluorescence lifetime imaging microscopy. <br />
+　Author	Okabe K, Inada N, ..., Funatsu T, Uchiyama S<br />
+の結果のように．<br />
+通常は，片対数（蛍光強度を対数表示）で表すので，二つの直線でフィットできるようです．</p>
+<p>さて，この状況は，どのように考えればいいのでしょう？<br />
+論文には，<br />
+　fast and slow fluorescence decays of FPT originated from the hydrogen-bonded and the hydrogen bond-free DBD-AA units,<br />
+とあり，つまり，<br />
+　二つの逐次反応で，早い反応と遅い反応とに分けることができる<br />
+というものでした．</p>
+<p>逐次反応というと，<a href="Chemical reactin-05.html">ここ</a>，で説明したように，</p>
+<p><img src="Chemical reactin-29.gif" width="198" height="40" /></p>
+<p>なる反応です．ここで，<br />
+　A：初期状態（蛍光を発する）<br />
+　B：中間状態（蛍光を発する）<br />
+　C：退色状態（蛍光を発しない）<br />
+とすると，観察できる蛍光は，AとBの状態の和となります．<br />
+もちろん，A状態とB状態では蛍光強度は違うと考えていい（同じでもいい）ので，それを加味すると，</p>
+<p><img src="Chemical reactin-32.gif" width="156" height="42" /></p>
+<p><img src="Chemical reactin-33.gif" width="312" height="68" /></p>
+<p>から，</p>
+<p><img src="FlIM-01.gif" width="514" height="70" /></p>
+<p>となります．整理すると，</p>
+<p><img src="FlIM-02.gif" width="541" height="83" /></p>
+<p>この，第1，2項の係数が<span class="X-Large-RED">”＋”</span>となる条件があればいいわけです．</p>
+<p>第2項を見ると，マイナスがついていますので，<br />
+<span class="Large-Bold-RED">　k<sub>1</sub> &gt;k<sub>2</sub></span></p>
+<p> である必要があります．<br />
+さらに，第一項の係数も<span class="X-Large-RED">”＋”</span>となる必要がありますが，これを吟味してもなかなか条件がはっきりしません．<br />
+そこで，このように考えてみましょう．<br />
+　蛍光は下がる方向にある<br />
+という事実です．つまり，<br />
+　微分値は常にマイナス<br />
+です．</p>
+<p>そこで，t=0，での微分値を計算してみましょう．</p>
+<p><img src="FlIM-03.gif" width="595" height="83" /></p>
+<p><img src="FlIM-04.gif" width="410" height="262" /></p>
+<p>となります．</p>
+<p>つまり，</p>
+<p class="Large-Bold-RED">　k<sub>1</sub> &gt;k<sub>2</sub>　：　早い反応のあとに遅い反応がくる</p>
+<p class="Large-Bold-RED">　β &gt; α　：　最初の状態の蛍光の方が強い</p>
+<p>というに条件を満たせば，</p>
+<p>　<span class="Large-Bold-Blue">二つの指数関数の和</span></p>
+<p>で蛍光強度が減少することとなります．</p>
+<p>エクセルで計算すると，このようになります．</p>
+<p><img src="FLIM-01.jpg" alt="" width="749" height="524" /></p>
+<p><span class="style7"><a href="kenkyu.html"><img src="TOP.png" alt="t" width="57" height="34" /></a></span></p>
+<p>&nbsp;</p>
+</body>
+</html>

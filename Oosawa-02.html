@@ -1,0 +1,127 @@
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  tex2jax: {
+    inlineMath: [ ['$','$'], ['\\(','\\)'] ],
+    processEscapes: true
+  },
+  TeX: {
+    extensions: ["mhchem.js"]
+  },
+  CommonHTML: {
+    matchFontHeight: false
+  }
+});
+</script>
+<script type="text/javascript" async
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS_CHTML">
+</script>
+
+
+	
+
+
+
+<link href="160324.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+<title>Oosawa</title>
+</head>
+
+<body>
+<p class="X-Large-Bold-RED">大沢流　手づくり統計力学-02　</p>
+<p>&nbsp;</p>
+<p class="Large-Bold-Red">最初の分布</p>
+<p>&nbsp;</p>
+<p>コインM枚をN人にランダムに配布する分布は，</p>
+<p>$$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  \mathrm{ P(n)  }<br>
+  &amp;= \begin{pmatrix}M \\ n \end{pmatrix}<br>
+  \left(\frac{1}{N} \right)^n<br>
+  \left( 1 - \frac{1}{N} \right)^{M-n} \\<br>
+  &amp;= \ _{M}C_n \left(\frac{1}{N} \right)^n<br>
+  \left( 1 - \frac{1}{N} \right)^{M-n} \\<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }<br>
+$$</p>
+<p>となりますので，，その分布は二項分布となります．</p>
+<p>コイン600枚を100人にランダムに配布する場合には，<br>
+</p>
+<p>$$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  \mathrm{ P(n)  }<br>
+  &amp;= \begin{pmatrix}600 \\ n \end{pmatrix}<br>
+  \left(\frac{1}{100} \right)^n<br>
+  \left(\frac{99}{100} \right)^{600-n} \\<br>
+  &amp;= \ _{600}C_n \left(\frac{1}{100} \right)^n<br>
+  \left(\frac{99}{100} \right)^{600-n} \\<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }
+  <br>
+  $$<br>
+</p>
+<p>となります．</p>
+<p>&nbsp;</p>
+<p class="Large-Bold-Red">丁寧な説明</p>
+<p>も少し丁寧に説明していきます．</p>
+<p>1枚のコインをある特定の人が<span class="Blue-Bold">受け取る確率</span>，<span class="Blue-Bold">受け取らない確率</span>は，</p>
+<p>$$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  p &amp;= \frac{1}{N} \\<br>
+  1-p &amp;= 1 - \frac{1}{N} \\<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }<br>
+$$</p>
+<p>となります．<span class="Blue-Bold">M枚中，n枚だけ特定の人に渡る確率</span>は，</p>
+<p>$$
+  <br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  \left(\frac{1}{N}\right)^n \left( 1 - \frac{1}{N} \right)^{M-n} \\<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }
+  <br>
+$$</p>
+<p>となりますが，どのｍ枚でもいいので，M枚からｍ枚を選ぶ方法は，</p>
+<p>$$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  \begin{pmatrix}M \\ n \end{pmatrix} = \ _{M}C_n = \frac{M!}{n! (M - n)!}<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }
+  <br>
+$$</p>
+<p>となります．したがって，</p>
+<p>$$<br>
+{ \Large \displaystyle <br>
+\begin{equation}<br>
+\begin{split}<br>
+\mathrm{ P(n)  }<br>
+&amp;= \ _{M}C_n \left(\frac{1}{N} \right)^n<br>
+\left( 1 - \frac{1}{N} \right)^{M-n} \\<br>
+\end{split}<br>
+\end{equation}<br>
+}<br>
+$$</p>
+<p>となります．</p>
+<p>次ページから，実際にやり取りをしていきましょう．</p>
+<p>&nbsp;</p>
+<p><span class="style7"><a href="index.html"><img src="L-arrow.png" width="57" height="34" alt=""/><img src="TOP.png" alt="t" width="57" height="34" border="0" /></a></span><a href="Oosawa-03.html"><img src="R-arrow.png" width="57" height="34" alt=""/></a></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+</body>
+</html>

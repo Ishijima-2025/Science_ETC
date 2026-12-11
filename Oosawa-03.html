@@ -1,0 +1,125 @@
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  tex2jax: {
+    inlineMath: [ ['$','$'], ['\\(','\\)'] ],
+    processEscapes: true
+  },
+  TeX: {
+    extensions: ["mhchem.js"]
+  },
+  CommonHTML: {
+    matchFontHeight: false
+  }
+});
+</script>
+<script type="text/javascript" async
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS_CHTML">
+</script>
+
+
+	
+
+
+
+<link href="160324.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+<title>Oosawa</title>
+</head>
+
+<body>
+<p class="X-Large-Bold-RED">大沢流　手づくり統計力学-03　</p>
+<p>&nbsp;</p>
+<p class="Large-Bold-Red">十分に時間が経過した場合</p>
+<p>実際のやり取りを計算するのではなく，</p>
+<p>　<span class="Blue-Bold">十分に時間が経過して，分布が安定した状態</span></p>
+<p>を考えます．</p>
+<p>1回のステップでは，<span class="Blue-Bold">異なる二人をランダムに抽出して，コインを出す，コインを受け取る役割を果たす</span>ことになります．</p>
+<p><br>
+  <span class="Large-Bold-Blue">コインを $n$ 枚持つ人が1枚出し、$m$ 枚持つ人が1枚受け取る</span>，場合を考えます．</p>
+<p class="Blue-Bold">  (n,m) -&gt; (n-1,m+1)</p>
+<p>十分に時間が経過した場合，</p>
+<p class="Blue-Bold">  (n,m) -&gt; (n-1,m+1)</p>
+<p>  と<span class="Large-Bold-Blue">逆方向</span>の遷移，</p>
+<p class="Large-Bold-Blue">  コインを $n-1$ 枚持つ人が1枚受け取り、$m+1$ 枚持つ人が1枚出す</p>
+<p class="Blue-Bold">  (n-1,m+1) -&gt; (n,m)</p>
+<p>  は等しくなります．十分に時間が経過して，分布が安定した状態なので．</p>
+<p>これは，<span class="Large-Bold-Red">詳細釣り合い</span>の関係から説明できます．</p>
+<p>  詳細釣り合いとは，<span class="Red-Bold">任意の2つの状態の間で、「行く確率」と「戻る確率」が1対1で完全に釣り合っている状態</span>です。</p>
+<p>簡単に考えると，<span class="Blue-Bold">ランダムに二人を抽出する場合，手持ちのコインの枚数は関係ない</span>から，です．</p>
+<p>&nbsp;</p>
+<p><span class="Large-Bold-Red">確率</span>で考えると，二人を選ぶ確率は，</p>
+<p>$$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  P(n)P(m) &amp;= P(n-1)P(m+1) \\<br>
+  \frac{P(n)}{P(n-1)} &amp;= \frac{P(m+1)}{P(m)}<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }
+  <br>
+$$</p>
+<p>となります．ここで，<span class="Blue-Bold">m=0</span>，を考えると（ｍはいくつでも成り立つので），</p>
+<p>  $$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  \frac{P(n)}{P(n-1)} &amp;= \frac{P(1)}{P(0)} \\<br>
+  n=1 : \ \frac{P(1)}{P(0)} &amp;= \frac{P(1)}{P(0)} \\<br>
+  n=2 : \ \frac{P(2)}{P(1)} &amp;= \frac{P(1)}{P(0)} \\<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }
+  <br>
+$$</p>
+<p>となり，その比は変わらず<span class="Blue-Bold">定数</span>となります．</p>
+<p>  $$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  \frac{P(n)}{P(n-1)} &amp;= \frac{P(1)}{P(0)} \equiv r \\<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }
+  <br>
+$$</p>
+<p>  $$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  P(1) &amp;= P(0)\ r \\<br>
+  P(2) &amp;= P(1)\ r = P(0) \ r^2 \\<br>
+  P(n) &amp;=  P(0) \ r^n \\<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }
+  <br>
+$$</p>
+<p>すべての総和の確率が１なので，必然的に，<span class="Large-Bold-Red">0≦ r ≦  1</span>，となります．1以上だったら発散しちゃいますから．</p>
+<p>$$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  \sum_{i=1}^{\infty} P(i) &amp;= P(0)\ (1 + r + r^2 + ....) =1 \\<br>
+  Y &amp;\equiv 1 + r + r^2 + .... \\<br>
+  rY &amp;=  r + r^2 + .... \\<br>
+  Y - r Y &amp;= 1 \\<br>
+  Y &amp;= \frac{1}{1-r} \\<br>
+  P(0) \frac{1}{1-r} &amp;=1 \\<br>
+  P(0) &amp;= 1-r \\<br>
+  P(n) &amp;= (1-r) \ r^n<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }
+  <br>
+$$</p>
+<p>となります．ここで，<span class="Blue-Bold">ｒは定数</span>，であることに注意です．</p>
+<p class="Large-Bold-Red">&nbsp;</p>
+<p>&nbsp;</p>
+<p><span class="style7"><a href="index.html"><img src="L-arrow.png" width="57" height="34" alt=""/><img src="TOP.png" alt="t" width="57" height="34" /></a></span><a href="Oosawa-04.html"><img src="R-arrow.png" width="57" height="34" alt=""/></a></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  tex2jax: {
+    inlineMath: [ ['$','$'], ['\\(','\\)'] ],
+    processEscapes: true
+  },
+  TeX: {
+    extensions: ["mhchem.js"]
+  },
+  CommonHTML: {
+    matchFontHeight: false
+  }
+});
+</script>
+<script type="text/javascript" async
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS_CHTML">
+</script>
+
+
+	
+
+
+
+<link href="160324.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+<title>Oosawa</title>
+</head>
+
+<body>
+<p class="X-Large-Bold-RED">大沢流　手づくり統計力学-01　</p>
+<p class="X-Large-Bold-RED">&nbsp;</p>
+<p>私のボスのボスである，大沢文夫先生，生物物理学会に大きな影響を与えた先生ですが，その中に，</p>
+<p>　大沢流　手づくり統計力学</p>
+<p>というものがあります．<a href="https://www.unp.or.jp/ISBN/ISBN978-4-8158-0674-3.html" target="_blank">書籍</a>，<a href="https://sites.google.com/view/bpwakate/%E5%87%BA%E7%89%88%E7%89%A9%E5%85%AC%E9%96%8B%E8%A8%98%E4%BA%8B/%E5%A4%A7%E6%B2%A2%E7%B5%B1%E8%A8%88%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88?authuser=0" target="_blank">シミュレーションサイト</a>，<a href="https://www.youtube.com/watch?v=_7-ur8oOjbM" target="_blank">YouTube</a>，などいろいろまだHPが開設されています．</p>
+<p>&nbsp;</p>
+<p>ここでも実際に理論計算，シミュレーションを行ってみましょう．</p>
+<p>条件は，</p>
+<p class="Blue-Bold">コインM枚をN人にランダムに配布する．</p>
+<p class="Blue-Bold">その後ランダムに二人選んで，一人はコインを<span class="Large-Bold-Blue">出す</span>，もう一人はコインを<span class="Large-Bold-Blue">もらう</span>，を繰り返す．</p>
+<p class="Blue-Bold">コインが０の人が<span class="Large-Bold-Blue">出す</span>，に当たったらその回は<span class="Large-Bold-Blue">飛ばす</span>．</p>
+<p class="Blue-Bold">それを繰り返すとコインの持ち分はどのような<span class="Large-Bold-Blue">分布</span>となるか？</p>
+<p>というものです．</p>
+<p>ポイントは，</p>
+<p class="Blue-Bold">　あくまでランダム</p>
+<p class="Blue-Bold">　０以下にはならない</p>
+<p>というものです．単純に考えると，ランダムに交換するだけなので，持ち分もランダム，ある平均値の周りを分布するか，均一になるか，を想像しちゃいます．</p>
+<p>しかし，<span class="Large-Bold-Red">指数分布！</span>，になるのです．つまり，</p>
+<p class="Blue-Bold">　少数のたくさんコインを持っている人</p>
+<p class="Blue-Bold">　多数の少ないコインを持っている人</p>
+<p>という分布になるのです．．．まるで現代の貧富の差を示しているような．．</p>
+<p>では，実際に計算してみましょう．</p>
+<p>&nbsp;</p>
+<p>まずは，ランダムに配るとどうなるか，初期状態を考えていきましょう．</p>
+<p>とりあえず，</p>
+<p><span class="Blue-Bold">コイン600枚を10人にランダムに配布する．</span></p>
+<p>として考えていきましょう．</p>
+<p>&nbsp;</p>
+<p><span class="style7"><a href="index.html"><img src="TOP.png" alt="t" width="57" height="34" /></a></span><a href="Oosawa-02.html"><img src="R-arrow.png" width="57" height="34" alt=""/></a></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+</body>
+</html>

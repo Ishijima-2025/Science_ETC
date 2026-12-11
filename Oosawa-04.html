@@ -1,0 +1,148 @@
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  tex2jax: {
+    inlineMath: [ ['$','$'], ['\\(','\\)'] ],
+    processEscapes: true
+  },
+  TeX: {
+    extensions: ["mhchem.js"]
+  },
+  CommonHTML: {
+    matchFontHeight: false
+  }
+});
+</script>
+<script type="text/javascript" async
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS_CHTML">
+</script>
+
+
+	
+
+
+
+<link href="160324.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+.style7 {color: #000000; }
+</style>
+<title>Oosawa</title>
+</head>
+
+<body>
+<p class="X-Large-Bold-RED">大沢流　手づくり統計力学-04　</p>
+<p>&nbsp;</p>
+<p>ここで，<br>
+  $$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  r &amp;\equiv e^{- \beta}<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }  <br>
+$$</p>
+<p> とおきます．指数としたのですが，r，βは定数なので，指数関数に限定した話ではありません．</p>
+<p> <span class="Blue-Bold">期待値</span>を求めると，</p>
+<p>$$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+P(0) &amp;= 1-r = 1-e^{- \beta} \\<br>
+P(n) &amp;= P(0) \ r^n = P(0) e^{- n\beta}\\<br>
+\end{split}<br>
+\end{equation}<br>
+} <br>
+$$</p>
+<p>となりますので，</p>
+<p>$$<br>
+{ \Large \displaystyle <br>
+\begin{equation}<br>
+\begin{split}<br>
+&lt;n&gt; &amp;= \sum_{i=1}^{\infty} n P(n) = (1-e^{- \beta}) \sum_{i=1}^{\infty} n e^{- n\beta} \\<br>
+\end{split}<br>
+  \end{equation}<br>
+  } <br>
+$$</p>
+<p>となります．<span class="Blue-Bold">二段階の等比数列</span>を使うと，</p>
+<p>$$<br>
+  { \Large \displaystyle <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  Y &amp;\equiv \sum_{i=1}^{\infty} n e^{- n\beta} = e^{- \beta} + 2 e^{- 2\beta}+ 3 e^{- 3\beta} + ....\\<br>
+  e^{- \beta}Y &amp;=  e^{- 2\beta} + 2 e^{- 3\beta}+ 3 e^{- 4\beta} + ....\\<br>
+  Y - e^{- \beta}Y  &amp;=  e^{- \beta} + e^{- 2\beta} +  e^{- 3\beta}+  e^{- 4\beta} + ....\\<br>
+  W &amp;\equiv e^{- \beta} + e^{- 2\beta} +  e^{- 3\beta}+  e^{- 4\beta} + ....\\<br>
+  e^{- \beta}W &amp;= e^{- 2\beta} + e^{- 3\beta} +  e^{- 4\beta}+  e^{- 5\beta} + ....\\<br>
+  W - e^{- \beta}W &amp;=e^{- \beta} \\<br>
+  W &amp;= \frac{e^{- \beta}}{1-e^{- \beta}} \\<br>
+  Y - e^{- \beta}Y  &amp;=  W = \frac{e^{- \beta}}{1-e^{- \beta}} \\<br>
+Y &amp;= \frac{e^{- \beta}}{(1-e^{- \beta})^2} \\<br>
+\end{split}<br>
+  \end{equation}<br>
+  } <br>
+$$</p>
+<p>となります．<span class="Blue-Bold">期待値</span>は，</p>
+<p>$$<br>
+  { \Large \displaystyle <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  &lt;n&gt; &amp;=  (1-e^{- \beta}) \sum_{i=1}^{\infty} n e^{- n\beta} \\<br>
+&amp;= (1-e^{- \beta})\frac{e^{- \beta}}{(1-e^{- \beta})^2} = \frac{e^{- \beta}}{1-e^{- \beta}} = \frac{r}{1-r} \\<br>
+\end{split}<br>
+  \end{equation}<br>
+  } <br>
+$$</p>
+<p>となります．最初に設定した，<span class="Large-Bold-Blue">β</span>，を求めましょう</p>
+<p>$$<br>
+  { \Large \displaystyle <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  &lt;n&gt; - r&lt;n&gt; &amp;= r \\<br>
+  r(1+&lt;n&gt;) &amp;=&lt;n&gt; \\<br>
+  r &amp;= e^{- \beta} = \frac{&lt;n&gt;}{1+&lt;n&gt;} \\<br>
+  -\beta &amp;=  ln \frac{&lt;n&gt;}{1+&lt;n&gt;} <br>
+  \end{split}<br>
+  \end{equation}<br>
+  }  <br>
+$$</p>
+<p>となります．</p>
+<p>平均，&lt;n&gt;，は，コインの枚数M，人数Nとすると，M/N，となります．<br>
+M=600，N=100，とすると，&lt;n&gt; = 6 となります．</p>
+<p>まとめると，</p>
+<p>$$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  P(0) &amp;= 1-r = 1-e^{- \beta} = 1-\frac{&lt;n&gt;}{1+&lt;n&gt;} =\frac{1}{1+&lt;n&gt;}\\<br>
+  P(n) &amp;=  P(0) \ r^{ n}\\<br>
+  &amp;= \frac{1}{1+&lt;n&gt;}  \left[\frac{&lt;n&gt;}{1+&lt;n&gt;} \right]^n \\<br>
+  P(n) &amp;=  P(0) \ e^{- n\beta}\\<br>
+  &amp;= \frac{1}{1+&lt;n&gt;} exp \left[ \left(ln \frac{&lt;n&gt;}{1+&lt;n&gt;} \right) n \right]<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }  <br>
+$$</p>
+<p>となり，&lt;n&gt; = 6，で考えると，<br>
+  $$<br>
+  { \Large \displaystyle  <br>
+  \begin{equation}<br>
+  \begin{split}<br>
+  P(n) &amp;=  \frac{1}{7}  \left[\frac{6}{7}  \right]^n =   \frac{1}{7}  exp \left[ \left(ln \frac{6}{7} \right) n \right]<br>
+  \end{split}<br>
+  \end{equation}<br>
+  }   <br>
+$$</p>
+<p>となります．</p>
+<p>&nbsp;</p>
+<p>実際にシミュレーションを行ってみました．動画は，<a href="Movies.html">こちら</a>．</p>
+<p>わかりやすくするために，<br>
+  <span class="Blue">　M=6,000<br>
+　N=1,000</span><br>
+としました．</p>
+<p class="Large-Bold-Red">&nbsp;</p>
+<p>&nbsp;</p>
+<p><span class="style7"><a href="index.html"><img src="L-arrow.png" width="57" height="34" alt=""/><img src="TOP.png" alt="t" width="57" height="34" /></a></span></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+</body>
+</html>
